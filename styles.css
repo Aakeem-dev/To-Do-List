@@ -1,0 +1,97 @@
+body{
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #efefef;
+
+    /* Complex background using multiple gradients */
+  background: 
+        /* Top layer: a semi-transparent radial gradient */
+      radial-gradient(circle at top left, rgba(255, 100, 100, 0.5), transparent 30%),
+        
+        /* Middle layer: a linear gradient with multiple color stops */
+      linear-gradient(to right, #4B86B9, #B2B1BF, #F16351),
+
+        /* Bottom layer: a solid color (only the last one can be a color) */
+      #345a99; 
+}
+
+#container{
+  width: 25%;
+  max-width: 500px;
+  height: auto;
+  margin: auto;
+  padding: 10px;
+}
+
+.item-list{
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-list li{
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: normal;
+  margin: 10px 0;
+  border-bottom: 1px solid rgba(100,100,100, .2);
+  padding: 10px 0;
+}
+
+.item-text:focus {
+  outline: none;
+  background-color: rgba(99, 119, 142, 0.1); /* Optional: very light tint */
+}
+
+button{
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer; 
+  user-select: none;
+}
+
+.unchecked{
+  font-size: 20px;
+}
+
+.checked{
+  text-shadow: 0px 0px 4px rgba(150, 0, 0, 0.8);
+  font-size: 12px;
+  transition: text-shadow 0.2s ease-in-out;
+  transform: scale(1.4); 
+}
+
+.removal-button{
+  display: none;
+}
+.removal-button.active-removal-button{
+  display: inline;
+  font-size: 20px;
+}
+
+.hidden{
+  display: none;
+}
+
+#edit-btns{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+#add-item{
+  font-size: 14px;
+  border: .8px solid rgba(0, 150, 0, 0.8);
+  border-radius: 4px;
+  padding: 4px;
+}
+
+#remove-items{
+  font-size: 14px;
+  border: .8px solid rgba(150, 0, 0, 0.8);
+  border-radius: 4px;
+  padding: 4px;
+}
